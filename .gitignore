@@ -1,0 +1,13 @@
+# فایل‌های سیستم‌عامل و ویرایشگر
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+
+# فایل‌های موقت و لاگ
+*.log
+*.tmp
+
+# مخارج محلی mongosh
+.mongoshrc.js
