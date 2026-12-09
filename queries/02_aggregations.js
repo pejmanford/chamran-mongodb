@@ -1,6 +1,6 @@
 // queries/02_aggregations.js — گزارش‌های تجمیعی (Aggregation Pipeline)
 //
-//   cd chamran-university-db
+//   cd "<پوشهٔ پروژه>"
 //   mongosh "mongodb://127.0.0.1:27017/chamran_university" --file queries/02_aggregations.js
 //
 // هر بخش یک گزارش واقعی از دانشگاه است؛ نتیجهٔ هر گزارش در چند سطر چاپ می‌شود.

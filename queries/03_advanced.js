@@ -1,6 +1,6 @@
 // queries/03_advanced.js — قابلیت‌های پیشرفته MongoDB
 //
-//   cd chamran-university-db
+//   cd "<پوشهٔ پروژه>"
 //   mongosh "mongodb://127.0.0.1:27017/chamran_university" --file queries/03_advanced.js
 //
 // جست‌وجوی متنی، پرس‌وجوی جغرافیایی، تراکنش، برنامهٔ اجرا (explain)، اعتبارسنج و $merge.

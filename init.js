@@ -1,6 +1,6 @@
 // init.js — ساخت کامل دیتابیس «دانشگاه چمران رشت» از صفر
 //
-//   cd chamran-university-db
+//   cd "<پوشهٔ پروژه>"
 //   mongosh "mongodb://127.0.0.1:27017" --file init.js
 //
 // هشدار: دیتابیس هم‌نام در صورت وجود، پاک و از نو ساخته می‌شود.
@@ -34,7 +34,7 @@
   if (missing.length) {
     print(`✗ فایل‌های پروژه پیدا نشدند (مثلاً «${missing[0]}»).`);
     print("  ابتدا با cd به پوشهٔ پروژه بروید و دوباره اجرا کنید:");
-    print("  cd chamran-university-db && mongosh \"mongodb://127.0.0.1:27017\" --file init.js");
+    print("  cd \"<پوشهٔ پروژه>\" && mongosh \"mongodb://127.0.0.1:27017\" --file init.js");
     quit();
   }
 

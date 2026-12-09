@@ -1,6 +1,6 @@
 // queries/01_basics.js — پرس‌وجوهای پایه و CRUD
 //
-//   cd chamran-university-db
+//   cd "<پوشهٔ پروژه>"
 //   mongosh "mongodb://127.0.0.1:27017/chamran_university" --file queries/01_basics.js
 //
 // مجموعه‌ای کوچک از عملیات خواندن/نوشتن روی داده‌های واقعی دیتابیس.
